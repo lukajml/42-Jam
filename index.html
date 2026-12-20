@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>42 Jam – 19–21 février 2027 / February 19–21, 2027</title>
+<meta name="description" content="42 Jam: 48h pour créer, apprendre et progresser ensemble. 48 hours to build, learn and grow together. 42 Marseille.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky:#7f9fcc; --ice:#eef4ff; --navy:#1f1157; --royal:#3d5bd9; --white:#fff;
+    --display:"Unbounded","Arial Black",Impact,sans-serif;
+    --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);background:var(--sky);color:var(--navy);line-height:1.6;font-size:1.05rem}
+  html[lang="fr"] [data-l="en"], html[lang="en"] [data-l="fr"]{display:none}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+
+  .wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+  .lang{position:fixed;top:max(.75rem,env(safe-area-inset-top));right:.75rem;display:flex;background:var(--ice);border:2px solid var(--navy);border-radius:2rem;z-index:5}
+  .lang button{font:700 .9rem var(--body);border:0;background:none;color:var(--navy);padding:.4rem .9rem;border-radius:2rem;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--navy);color:var(--white)}
+
+  header{padding:clamp(5rem,14vw,8rem) 0 3rem;background:linear-gradient(170deg,#a9c4ee 0%,var(--sky) 70%)}
+  h1{font:800 clamp(4.5rem,24vw,11rem)/.82 var(--display);color:var(--white);letter-spacing:-.02em;text-transform:uppercase}
+  h1 span{display:block;font-size:.62em;letter-spacing:.03em}
+  .dates{margin-top:1.75rem;font:500 clamp(1rem,3.6vw,1.35rem)/1.5 var(--display);color:var(--navy)}
+  .pitch{margin-top:1.25rem;max-width:34rem;font-size:1.2rem;font-weight:500}
+
+  main{background:var(--ice)}
+  section{padding:2.5rem 0;border-bottom:2px solid var(--navy)}
+  section:last-child{border-bottom:0}
+  h2{font:800 1.4rem/1.2 var(--display);margin-bottom:1rem}
+  p+p{margin-top:.75rem}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1.25rem}
+  .facts strong{display:block;font:800 1.6rem/1.2 var(--display)}
+  ul.links{list-style:none;padding:0;display:grid;gap:.6rem}
+  ul.links a{display:block;padding:.8rem 1rem;border:2px solid var(--navy);border-radius:.4rem;font-weight:700;text-decoration:none;background:var(--white)}
+  ul.links a:hover{background:var(--navy);color:var(--white)}
+  .soon{font-style:italic;opacity:.75}
+  footer{background:var(--navy);color:var(--ice);padding:1.5rem 0 2rem;font-size:.95rem;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="lang" role="group" aria-label="Langue / Language">
+  <button type="button" data-set="fr" aria-pressed="true">FR</button>
+  <button type="button" data-set="en" aria-pressed="false">EN</button>
+</div>
+
+<header>
+  <div class="wrap">
+    <h1>42<span>Jam</span></h1>
+    <p class="dates">
+      <span data-l="fr">Du vendredi 19 février 2027, 19:42<br>au dimanche 21 février 2027, 19:42</span>
+      <span data-l="en">From Friday, February 19, 2027, 7:42 pm<br>to Sunday, February 21, 2027, 7:42 pm</span>
+    </p>
+    <p class="pitch">
+      <span data-l="fr">48h pour créer, apprendre et progresser ensemble. Jeux, logiciels, sites web : tous les formats sont acceptés.</span>
+      <span data-l="en">48 hours to build, learn and grow together. Games, software, websites: every format is welcome.</span>
+    </p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section id="infos">
+      <h2><span data-l="fr">L’essentiel</span><span data-l="en">The essentials</span></h2>
+      <div class="facts">
+        <div><strong>48h</strong><span data-l="fr">autour d’un thème commun</span><span data-l="en">around a shared theme</span></div>
+        <div><strong>50</strong><span data-l="fr">places</span><span data-l="en">spots</span></div>
+        <div><strong>42 Marseille</strong><span data-l="fr">sur le campus</span><span data-l="en">on campus</span></div>
+      </div>
+      <p>
+        <span data-l="fr">Un événement organisé par des étudiants de 42 Marseille. L’objectif : s’amuser, apprendre de nouvelles compétences et avancer ensemble.</span>
+        <span data-l="en">An event organized by students of 42 Marseille. The goal: have fun, learn new skills and make progress together.</span>
+      </p>
+    </section>
+
+    <section id="rules">
+      <h2><span data-l="fr">Règlement</span><span data-l="en">Rules</span></h2>
+      <ul class="links">
+        <li><a href="regles-42jam.pdf" data-l="fr">Règlement (PDF, français)</a></li>
+        <li><a href="rules-42jam.pdf" data-l="en">Rules (PDF, English)</a></li>
+      </ul>
+      <p class="soon">
+        <span data-l="fr">Le règlement sera publié ici dès qu’il sera finalisé.</span>
+        <span data-l="en">The rules will be posted here as soon as they are finalized.</span>
+      </p>
+    </section>
+
+    <section id="theme">
+      <h2><span data-l="fr">Thème, programme et lots</span><span data-l="en">Theme, schedule and prizes</span></h2>
+      <p>
+        <span data-l="fr">Le thème sera révélé au lancement, le vendredi à 19:42. Le programme détaillé et les lots seront annoncés ici.</span>
+        <span data-l="en">The theme will be revealed at the start, on Friday at 7:42 pm. The detailed schedule and prizes will be announced here.</span>
+      </p>
+    </section>
+
+    <section id="sponsors">
+      <h2><span data-l="fr">Avec le soutien de</span><span data-l="en">With the support of</span></h2>
+      <p><a href="https://www.lexaloffle.com" rel="noopener">Lexaloffle Games (Pico-8)</a></p>
+      <p><a href="https://aseprite.org" rel="noopener">Aseprite (Igara Studio)</a></p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>made by anansmet and lulauren with ❤️.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, buttons=document.querySelectorAll('.lang button');
+  function set(l){
+    root.lang=l;
+    buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l));});
+    try{localStorage.setItem('jam-lang',l);}catch(e){}
+    if(location.hash==='#fr'||location.hash==='#en'){history.replaceState(null,'','#'+l);}
+  }
+  var l=null;
+  if(location.hash==='#en'||location.hash==='#fr'){l=location.hash.slice(1);}
+  if(!l){try{l=localStorage.getItem('jam-lang');}catch(e){}}
+  if(!l){l=(navigator.language||'fr').toLowerCase().indexOf('fr')===0?'fr':'en';}
+  set(l);
+  buttons.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set);});});
+})();
+</script>
+</body>
+</html>
